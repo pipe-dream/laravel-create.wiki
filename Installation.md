@@ -11,4 +11,6 @@ The next downloads the official Pipe Dream File Factory to generate files specif
 
 The last command automatically discovers Pipe Dream packages, and (re)builds the Javascript files to be served at `/pipe-dream`
 
-After you've installed Pipe Dream you can head to `localhost/pipe-dream` to kickstart your project
+After you've installed Pipe Dream you can head to `localhost/pipe-dream` to kickstart your project.
+
+You can see a list of available Pipe Dream packages [here](https://github.com/topics/pipe-dream-file-factory)
