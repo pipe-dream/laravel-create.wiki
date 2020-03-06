@@ -30,7 +30,7 @@ Entities can be one of four types:
 * PivotTable
 * Table
 
-The inheritance of each Entity are as follows:
-UserModel extends Model
-Model extends Table
-PivotTable extends Table
+The inheritance of each Entity are as follows:  
+UserModel extends Model  
+Model extends Table  
+PivotTable extends Table  
